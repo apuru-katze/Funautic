@@ -1,3 +1,5 @@
+# THIS REPO HAS BEEN ARCHIVED, SINCE I LOST MY INTEREST TO MAINTAINCE IT.
+
 # Funautic Modpack
 
 To import modpack, use link bellow and paste at import section. You can download my modpack by clicking download bellow
